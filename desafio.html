@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Desafio Final</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+    }
+
+    #container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .card {
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      padding: 10px;
+      width: 200px;
+      cursor: pointer;
+    }
+
+    #detalhes {
+      margin-top: 20px;
+      border-top: 2px solid #ccc;
+      padding-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Sistema de Usuários</h1>
+
+  <input type="text" id="busca" placeholder="Buscar usuário...">
+
+  <p id="status"></p>
+
+  <div id="container"></div>
+
+  <div id="detalhes"></div>
+
+  <script src="./desafioF.js"></script>
+</body>
+</html>

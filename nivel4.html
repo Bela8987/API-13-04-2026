@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Nível 4</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+    }
+
+    .container {
+      margin: 20px;
+    }
+
+    .card {
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      padding: 10px;
+      margin: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>NÍVEL 4</h1>
+
+  <div class="container">
+    <h2>Buscar Posts</h2>
+    <input type="text" id="buscaPost" placeholder="Digite para buscar...">
+    <div id="posts"></div>
+  </div>
+
+  <div class="container">
+    <h2>Buscar CEP</h2>
+    <input type="text" id="cep" placeholder="Digite o CEP">
+    <button onclick="buscarCEP()">Buscar</button>
+    <div id="resultadoCEP"></div>
+  </div>
+
+  <div class="container">
+    <h2>Formulário</h2>
+    <form id="form">
+      <input type="text" id="nome" placeholder="Nome" required><br><br>
+      <input type="email" id="email" placeholder="Email" required><br><br>
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+
+  <script src="./nivel4.js"></script>
+</body>
+</html>
